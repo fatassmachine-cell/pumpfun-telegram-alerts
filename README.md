@@ -4,7 +4,7 @@ A Telegram bot that posts new pump.fun and PumpSwap coins that pass your filters
 
 Built on the [Monolith API](https://ketos-theta.vercel.app/docs.html). No dependencies, Node 20 or newer.
 
-**[Get a free Monolith key](https://ketos-theta.vercel.app/monolith.html)**
+**[Get a free Monolith key](https://ketos-theta.vercel.app/monolith.html)** (works on Free; `DEEP_CHECK=1` needs Builder)
 
 ## Setup
 
