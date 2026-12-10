@@ -1,0 +1,14 @@
+{
+  "name": "pumpfun-telegram-alerts",
+  "version": "1.0.0",
+  "description": "Telegram alerts for new pump.fun and PumpSwap coins that pass holder, dev, sniper and bundle filters. Data from the Monolith API.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "node index.js --dry-run"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["solana", "pump.fun", "pumpswap", "telegram-bot", "memecoin", "token-alerts", "base", "monolith"],
+  "license": "MIT"
+}
