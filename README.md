@@ -2,9 +2,9 @@
 
 A Telegram bot that posts new pump.fun and PumpSwap coins that pass your filters: market cap, holders, top 10 share, dev, snipers and bundles. Base new pairs are optional.
 
-Built on the [Monolith API](https://ketos-theta.vercel.app/docs.html). No dependencies, Node 20 or newer.
+Built on the [Monolith API](https://www.ketossystems.com/docs.html). No dependencies, Node 20 or newer.
 
-**[Get a free Monolith key](https://ketos-theta.vercel.app/monolith.html)** (works on Free; `DEEP_CHECK=1` needs Builder)
+**[Get a free Monolith key](https://www.ketossystems.com/monolith.html)** (works on Free; `DEEP_CHECK=1` needs Builder)
 
 ## Setup
 
